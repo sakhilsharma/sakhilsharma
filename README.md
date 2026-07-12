@@ -60,9 +60,9 @@ I am a **Full-Stack Developer** and **Electronics and Communication Engineering*
 * 
 ### 📊 My GitHub Metrics
 
-![Sakhil's GitHub stats](https://github-readme-stats.vercel.app/api?username=sakhilsharma&show_icons=true&theme=radical&rank_icon=github)
+![Sakhil's GitHub Stats](https://github-readme-stats-ebon-three-77.vercel.app/api?username=sakhilsharma&show_icons=true&theme=radical&rank_icon=github)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=sakhilsharma&layout=compact&theme=radical&hide_border=false)
+![Top Languages](https://github-readme-stats-ebon-three-77.vercel.app/api/top-langs/?username=sakhilsharma&layout=compact&theme=radical)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=sakhilsharma&theme=radical)
+![GitHub Streak](https://streak-stats.demolab.com?user=sakhilsharma&theme=radical)
 
