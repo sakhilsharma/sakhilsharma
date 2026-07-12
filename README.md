@@ -69,7 +69,7 @@ A **Full-Stack Developer** and **Electronics & Communication Engineering** stude
 ---
 
 ### 🏆 Achievements & Education
-* **National Institute of Technology, Hamirpur**: Integrated M.Tech B.Tech in Electronics and Communication (CGPA: 8.25/10).
+* **National Institute of Technology, Hamirpur**: Integrated M.Tech B.Tech in Electronics and Communication (CGPA: 8.36/10).
 * **Smart India Hackathon 2024**: Developed a ship navigation system featuring real-time data processing in 36 hours.
 * **Electrothon 7.0 Participant**: Launched a full-stack job bidding platform, contributing 1000+ lines of production-grade code.
 * **Competitive Programming**: Active participant on **LeetCode** and **Codeforces**.
