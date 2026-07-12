@@ -46,7 +46,6 @@ A **Full-Stack Developer** and **Electronics & Communication Engineering** stude
 
 ### 🚀 Featured Projects
 
-## 🚀 Featured Projects
 
 ### **Apna Video Call** 📞
 - Developed a full-stack peer-to-peer video calling platform using **React, Node.js, WebRTC, and Socket.IO**.
