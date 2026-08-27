@@ -63,7 +63,7 @@ A **Full-Stack Developer** and **Electronics & Communication Engineering** stude
 - Designed and developed a high-performance personal portfolio showcasing **5+ full-stack projects**.
 - Optimized for responsive design, SEO, and fast page loading.
 - Hosted and deployed using **Netlify** with continuous deployment from GitHub.
-- 🔗 https://sakhil-sharma.netlify.app/
+- 🔗 https://website-sakhil-dev.netlify.app/
 
 ---
 
