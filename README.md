@@ -1,79 +1,126 @@
 # Hi there, I'm Sakhil Sharma 👋
 
-A **Full-Stack Developer** and **Electronics & Communication Engineering** student at **NIT Hamirpur** (Class of 2028), passionate about building scalable digital products. I specialize in developing responsive frontends, designing efficient backend architectures, implementing real-time communication systems, and deploying secure cloud-native applications. I'm driven by solving challenging problems, writing clean code, and building software that delivers meaningful impact.
+I'm a **Full-Stack Developer** and an **Electronics & Communication Engineering student at NIT Hamirpur (2023–2028)**, passionate about building scalable applications and solving challenging problems.
 
+I specialize in full-stack development, real-time communication systems, cloud infrastructure, and DevOps. I enjoy taking applications from development to production while continuously strengthening my foundations in Data Structures & Algorithms, System Design, and Computer Science fundamentals.
 
 ### 🔗 Connect with Me
+
 <p align="left">
-<a href="https://www.linkedin.com/in/sakhil-sharma-developer"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://leetcode.com/u/sakhil_123/"><img src="https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" alt="LeetCode" /></a>
-<a href="mailto:sakhilsharma123@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/sakhil-sharma-developer"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://leetcode.com/u/sakhil_123/"><img src="https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" /></a>
+<a href="mailto:sakhilsharma123@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 ---
 
 ### 🛠️ Technical Stack & Tools
 
-### **Programming & Core**
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+**Programming Languages & Core CS**
+
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Data Structures](https://img.shields.io/badge/DSA-Data%20Structures-blue?style=for-the-badge&logo=gitbook&logoColor=white)
-![LLD](https://img.shields.io/badge/LLD-Low%20Level%20Design-8A2BE2?style=for-the-badge)
 
-### **Frontend Development**
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+**Frontend & Mobile Development**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-### **Backend & Database**
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&logoColor=white)
+**Backend & Databases**
 
-### **DevOps, Cloud & Design**
+![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-black?style=for-the-badge&logo=socket.io&logoColor=white)
+
+**Cloud, DevOps & Infrastructure**
+
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2671E5?style=for-the-badge&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+**Computer Science Fundamentals**
+
+Data Structures & Algorithms | OOP | DBMS | Operating Systems | Computer Networks | Distributed Systems | Low-Level Design
+
+---
+
+### 💼 Experience
+
+**Flutter Development Intern — Medoc Health**  
+*June 2026 – August 2026*
+
+- Worked on production Flutter/Dart modules, improving application stability and maintainability.
+- Optimized Flutter UI components and responsiveness.
+- Collaborated with engineers through code reviews and integration workflows.
 
 ---
 
 ### 🚀 Featured Projects
 
+**1. Apna Video Call** 📞
 
-### **Apna Video Call** 📞
-- Developed a full-stack peer-to-peer video calling platform using **React, Node.js, WebRTC, and Socket.IO**.
-- Implemented low-latency real-time media streaming with a responsive UI optimized for desktop and mobile.
-- **Deployed on an AWS EC2 instance** using **Nginx** as a reverse proxy with **PM2** for process management.
-- Secured the application using **Let's Encrypt SSL certificates** and **DuckDNS** for dynamic DNS, enabling secure **HTTPS** access.
-- 🔗 https://video-call-frontend-w9cp.onrender.com/
+[Live Demo](https://video-call-frontend-w9cp.onrender.com/) | [GitHub](https://github.com/sakhilsharma/Video-Call)
 
-### **Gig-Connect** 💼
-- Engineered a real-time freelance bidding platform during **Electrothon 7.0**.
-- Integrated the **Gemini API** for AI-powered freelancer and project recommendations, improving search relevance.
-- Built a scalable full-stack application using **React, Node.js, Express, and MongoDB**.
+`React` `Node.js` `Express` `WebRTC` `Socket.IO` `MongoDB` `STUN` `TURN` `AWS EC2`
 
-### **Portfolio Website** 🌐
-- Designed and developed a high-performance personal portfolio showcasing **5+ full-stack projects**.
-- Optimized for responsive design, SEO, and fast page loading.
-- Hosted and deployed using **Netlify** with continuous deployment from GitHub.
-- 🔗 https://website-sakhil-dev.netlify.app/
+- Engineered a full-stack WebRTC video calling platform supporting real-time peer-to-peer audio/video communication.
+- Implemented Socket.IO signaling and concurrent session management.
+- Integrated **STUN and TURN servers** for NAT traversal, enabling connectivity across different network environments.
+- Utilized **Google's public STUN server** and **Metered OpenRelay's free TURN service** to establish WebRTC connections when direct peer-to-peer connectivity is unavailable.
+- Deployed the application on AWS EC2 with an Express/MongoDB backend and explored Kubernetes-based horizontal scaling.
+
+**2. Gig-Connect** 💼
+
+[GitHub](https://github.com/sakhilsharma/skillconnect-market)
+
+`React` `Node.js` `Express` `MongoDB` `TailwindCSS` `Gemini API`
+
+- Built a full-stack freelance and job-bidding platform during Electrothon 7.0.
+- Engineered a competitive performance-based ranking system for service providers, prioritizing performance metrics over conventional review-based rankings.
+- Integrated Gemini API for AI-powered freelancer and project recommendations.
+- Developed RESTful APIs for authentication, notifications, and core platform workflows.
+
+**3. Portfolio Website** 🌐
+
+[Live Website](https://website-sakhil-dev.netlify.app/)
+
+- Designed and developed a responsive personal portfolio showcasing projects and technical skills.
+- Focused on SEO, performance, and responsive UI.
+- Implemented continuous deployment using Netlify and GitHub.
 
 ---
 
-### 🏆 Achievements & Education
-* **National Institute of Technology, Hamirpur**: Integrated M.Tech B.Tech in Electronics and Communication (CGPA: 8.36/10).
-* **Smart India Hackathon 2024**: Developed a ship navigation system featuring real-time data processing in 36 hours.
-* **Electrothon 7.0 Participant**: Launched a full-stack job bidding platform, contributing 1000+ lines of production-grade code.
-* **Competitive Programming**: Active participant on **LeetCode** and **Codeforces**.
-* 
-### 📊 My GitHub Metrics
+### 🏆 Achievements & Competitive Programming
+
+- **1,500+ Problems Solved** across Codeforces and LeetCode.
+- **Codeforces:** Pupil | Maximum Rating: 1202 | Best Contest Rank: 2753.
+- **LeetCode:** Contest Rating: 1612 | Best Contest Rank: 2997.
+- **ICPC 2026 Online Round:** Solved 4/10 problems, securing approximately team rank 1802.
+- **Electrothon 7.0:** Built a full-stack job-bidding platform in a 36-hour hackathon, delivering 1,100+ lines of code.
+- **Smart India Hackathon 2024:** Developed a ship navigation system prototype, achieving 80% feature completion within 36 hours.
+
+---
+
+### 🎓 Education
+
+**National Institute of Technology, Hamirpur**
+
+Integrated M.Tech + B.Tech in Electronics and Communication Engineering  
+August 2023 – July 2028 | **CGPA: 8.36/10**
+
+---
+
+### 📊 GitHub Metrics
 
 ![Sakhil's GitHub Stats](https://github-readme-stats-ebon-three-77.vercel.app/api?username=sakhilsharma&show_icons=true&theme=radical&rank_icon=github)
 
@@ -81,3 +128,6 @@ A **Full-Stack Developer** and **Electronics & Communication Engineering** stude
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=sakhilsharma&theme=radical)
 
+---
+
+⭐ *Building, learning, and continuously improving.*
